@@ -4,3 +4,8 @@ Mumbai
 Kolkata
 Jaipur
 Chennai
+Dubai
+Pune
+Nashik
+Chandigarh
+Shimla
